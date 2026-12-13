@@ -21,7 +21,7 @@ def test_both_style_sheets_resolve_by_package_name():
         assert matplotlib.rcParams["text.usetex"] is False
         assert matplotlib.rcParams["mathtext.fontset"] == "cm"
         fig, ax = plt.subplots()
-        ax.set_xlabel(r"$f_{n,1}$ [Hz]")
+        ax.set_xlabel(r"$f_{1}$ [Hz]")
         fig.canvas.draw()  # renders the maths with matplotlib's own fonts
         plt.close(fig)
     assert matplotlib.rcParams["text.usetex"] is False  # the contexts put everything back
