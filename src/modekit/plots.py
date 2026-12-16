@@ -172,7 +172,6 @@ def plot_signal(
             axes[k].set_ylabel(
                 y_labels[ch]
             )  # by channel, so a silent one takes its label along
-        axes[k].grid(True, linestyle="--", alpha=0.7)
 
     if x_label is not None:
         axes[-1].set_xlabel(x_label)
@@ -1562,7 +1561,6 @@ def plot_synthesis(
         ax_mag.tick_params(which="both", direction="in", top=True, right=True)
         if y_labels is not None:
             ax_mag.set_ylabel(y_labels[k])
-        ax_mag.grid(True, linestyle="--", alpha=0.7)
 
         if phase:
             ax_ph = axes[rows_per_pair * k + 1]
@@ -1584,7 +1582,6 @@ def plot_synthesis(
             ax_ph.set_yticks([-180, -90, 0, 90, 180])
             ax_ph.tick_params(which="both", direction="in", top=True, right=True)
             ax_ph.set_ylabel("Phase [deg]")
-            ax_ph.grid(True, linestyle="--", alpha=0.7)
 
     for ax in axes:
         ax.set_xlim(xlim if xlim is not None else (freqs[0], freqs[-1]))
