@@ -346,7 +346,6 @@ def plot_signal_ci(
             axes[k].set_ylabel(
                 y_labels[ch]
             )  # by channel, so a silent one takes its label along
-        axes[k].grid(True, linestyle="--", alpha=0.7)
 
     if x_label is not None:
         axes[-1].set_xlabel(x_label)
@@ -613,7 +612,6 @@ def plot_pdfs(
         axes[k].xaxis.set_minor_locator(AutoMinorLocator())
         axes[k].yaxis.set_minor_locator(AutoMinorLocator())
         axes[k].tick_params(which="both", direction="in", top=True, right=True)
-        axes[k].grid(True, linestyle="--", alpha=0.7)
 
     if x_label is not None:
         axes[-1].set_xlabel(x_label)
